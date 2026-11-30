@@ -3,11 +3,11 @@
  "total_rows": 45708,
  "chains": {
   "praktiker_gr": {
-   "products": 37832,
+   "products": 44644,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18002.4
+   "seconds": 3438.0
   }
  }
 }
