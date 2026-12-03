@@ -2,11 +2,11 @@
  "date": "2026-12-03",
  "chains": {
   "praktiker_gr": {
-   "products": 36942,
+   "products": 44632,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18001.7
+   "seconds": 3591.6
   }
  }
 }
