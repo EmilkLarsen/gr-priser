@@ -1,13 +1,13 @@
 {
  "date": "2026-12-10",
- "total_rows": 45453,
+ "total_rows": 45853,
  "chains": {
   "praktiker_gr": {
-   "products": 38277,
+   "products": 45117,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18001.6
+   "seconds": 18474.7
   }
  }
 }
