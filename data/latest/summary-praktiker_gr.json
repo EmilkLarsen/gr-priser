@@ -1,12 +1,8 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "chains": {
   "praktiker_gr": {
-   "products": 45118,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 5,
-   "seconds": 13509.9
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   }
  }
 }
