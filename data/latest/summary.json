@@ -3,7 +3,7 @@
  "total_rows": 45759,
  "chains": {
   "praktiker_gr": {
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   }
  }
 }
